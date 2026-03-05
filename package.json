@@ -1,0 +1,27 @@
+{
+  "name": "nnptudm_ngay4",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tranlongvu-02-10/NNPTUDM_ngay4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tranlongvu-02-10/NNPTUDM_ngay4/issues"
+  },
+  "homepage": "https://github.com/tranlongvu-02-10/NNPTUDM_ngay4#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
